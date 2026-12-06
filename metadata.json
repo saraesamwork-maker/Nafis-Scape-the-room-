@@ -1,0 +1,6 @@
+{
+  "name": "Escape the Room — The Ultimate NAFS Challenge",
+  "description": "Think. Solve. Unlock. Escape! An interactive educational escape room adventure powered by Math, Science, and English NAFS challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
